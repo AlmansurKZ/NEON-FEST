@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Билеты — NEON FEST</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">NEON<span>FEST</span></a>
+
+    <nav class="navigation">
+        <a href="index.html">Главная</a>
+        <a href="lineup.html">Артисты</a>
+        <a href="schedule.html">Расписание</a>
+        <a href="map.html">Карта</a>
+        <a href="tickets.html">Билеты</a>
+        <a href="my-ticket.html">Мой билет</a>
+    </nav>
+
+    <a href="tickets.html" class="header-button">Купить билет</a>
+</header>
+
+<main class="tickets-page">
+
+    <section class="tickets-hero">
+        <p class="section-label">12–13 ИЮНЯ 2027 • АСТАНА</p>
+        <h1>GET YOUR <span>TICKET</span></h1>
+        <p>Выбери свой билет и стань частью NEON FEST.</p>
+    </section>
+
+    <section class="tickets-content">
+
+        <div class="tickets-heading">
+            <p class="section-label">ВЫБЕРИ СВОЙ ТАРИФ</p>
+            <h2>ТВОЙ ДОСТУП К МУЗЫКЕ</h2>
+        </div>
+
+        <div class="ticket-tariffs">
+
+            <article class="tariff-card">
+                <span class="tariff-number">01 / STANDARD</span>
+                <h3>STANDARD</h3>
+                <p class="tariff-description">Для настоящих любителей музыки.</p>
+                <div class="tariff-price">5 000 ₸</div>
+                <ul>
+                    <li>✓ Доступ на фестиваль</li>
+                    <li>✓ Все три сцены</li>
+                    <li>✓ Фудкорт</li>
+                    <li>✓ Два дня музыки</li>
+                </ul>
+                <button class="tariff-select" data-tariff="standard">
+                    Выбрать тариф
+                </button>
+            </article>
+
+            <article class="tariff-card featured">
+                <span class="popular-label">ПОПУЛЯРНЫЙ</span>
+                <span class="tariff-number">02 / VIP</span>
+                <h3>VIP</h3>
+                <p class="tariff-description">Больше комфорта и привилегий.</p>
+                <div class="tariff-price">12 000 ₸</div>
+                <ul>
+                    <li>✓ Все возможности Standard</li>
+                    <li>✓ VIP-зона</li>
+                    <li>✓ Отдельный вход</li>
+                    <li>✓ Зона отдыха</li>
+                </ul>
+                <button class="tariff-select" data-tariff="vip">
+                    Выбрать тариф
+                </button>
+            </article>
+
+            <article class="tariff-card">
+                <span class="tariff-number">03 / BACKSTAGE</span>
+                <h3>BACKSTAGE</h3>
+                <p class="tariff-description">Максимальный доступ к фестивалю.</p>
+                <div class="tariff-price">25 000 ₸</div>
+                <ul>
+                    <li>✓ Все возможности VIP</li>
+                    <li>✓ Backstage-зона</li>
+                    <li>✓ Эксклюзивный браслет</li>
+                    <li>✓ Особый доступ</li>
+                </ul>
+                <button class="tariff-select" data-tariff="backstage">
+                    Выбрать тариф
+                </button>
+            </article>
+
+        </div>
+
+        <section class="booking-panel">
+
+            <p class="section-label">ШАГ 2</p>
+            <h2>ВЫБОР БИЛЕТОВ И МЕСТ</h2>
+
+            <div class="booking-row">
+                <label for="ticket-quantity">Количество билетов</label>
+                <select id="ticket-quantity">
+                    <option value="1">1 билет</option>
+                    <option value="2">2 билета</option>
+                    <option value="3">3 билета</option>
+                    <option value="4">4 билета</option>
+                </select>
+            </div>
+
+            <h3 class="seat-title">ВЫБЕРИ МЕСТА</h3>
+            <p class="seat-hint">Нажимай на свободные места, чтобы выбрать их.</p>
+
+            <div class="seat-legend">
+                <span>🟢 Свободно</span>
+                <span>🟣 Выбрано</span>
+                <span>⚫ Недоступно</span>
+            </div>
+
+            <div class="seat-screen">СЦЕНА NEON FEST</div>
+
+            <div id="seat-map" class="seat-map">
+                <!-- Места создаются через JavaScript -->
+            </div>
+
+            <div class="booking-summary">
+                <div>
+                    <span>Тариф:</span>
+                    <strong id="selected-tariff">Не выбран</strong>
+                </div>
+                <div>
+                    <span>Выбрано мест:</span>
+                    <strong id="selected-seats">0</strong>
+                </div>
+                <div class="total-price">
+                    <span>Итого:</span>
+                    <strong id="total-price">0 ₸</strong>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="buyer-panel">
+
+            <p class="section-label">ШАГ 3</p>
+            <h2>ДАННЫЕ ПОКУПАТЕЛЯ</h2>
+
+            <form id="purchase-form">
+
+                <label for="buyer-name">Ваше имя</label>
+                <input
+                    type="text"
+                    id="buyer-name"
+                    placeholder="Введите имя"
+                    required
+                    minlength="2"
+                >
+
+                <label for="buyer-email">Электронная почта</label>
+                <input
+                    type="email"
+                    id="buyer-email"
+                    placeholder="example@mail.com"
+                    required
+                >
+
+                <button type="submit" class="purchase-button">
+                    ОФОРМИТЬ ЗАКАЗ →
+                </button>
+
+                <p class="demo-notice">
+                    Демонстрационная покупка. Реальное списание денег не производится.
+                </p>
+
+            </form>
+
+            <div id="purchase-message" class="purchase-message"></div>
+
+        </section>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">NEON<span>FEST</span></a>
+    <p>© 2027 NEON FEST. Все права защищены.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

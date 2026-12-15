@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Расписание — NEON FEST</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">NEON<span>FEST</span></a>
+
+        <nav class="navigation">
+            <a href="index.html">Главная</a>
+            <a href="lineup.html">Артисты</a>
+            <a href="schedule.html">Расписание</a>
+            <a href="map.html">Карта</a>
+            <a href="tickets.html">Билеты</a>
+            <a href="my-ticket.html">Мой билет</a>
+        </nav>
+
+        <a href="tickets.html" class="header-button">Купить билет</a>
+    </header>
+
+    <main class="schedule-page">
+
+        <section class="schedule-hero">
+            <p class="section-label">12–13 ИЮНЯ 2027 • АСТАНА</p>
+            <h1>FESTIVAL <span>SCHEDULE</span></h1>
+            <p>Выбирай сцену, следи за временем и планируй свой фестиваль.</p>
+        </section>
+
+        <section class="schedule-content">
+
+            <div class="schedule-heading">
+                <div>
+                    <p class="section-label">ПРОГРАММА ФЕСТИВАЛЯ</p>
+                    <h2>РАСПИСАНИЕ ВЫСТУПЛЕНИЙ</h2>
+                </div>
+
+                <div class="schedule-counter">
+                    Мой план: <span id="schedule-count">0</span>
+                </div>
+            </div>
+
+            <div class="day-buttons">
+                <button class="day-btn active" data-day="12 июня">
+                    12 ИЮНЯ
+                    <small>ПЕРВЫЙ ДЕНЬ</small>
+                </button>
+
+                <button class="day-btn" data-day="13 июня">
+                    13 ИЮНЯ
+                    <small>ВТОРОЙ ДЕНЬ</small>
+                </button>
+            </div>
+
+            <div class="stage-tabs">
+                <button class="stage-btn active" data-stage="all">Все сцены</button>
+                <button class="stage-btn" data-stage="MAIN STAGE">MAIN STAGE</button>
+                <button class="stage-btn" data-stage="NEON STAGE">NEON STAGE</button>
+                <button class="stage-btn" data-stage="UNDERGROUND">UNDERGROUND</button>
+            </div>
+
+            <div id="schedule-list" class="schedule-list">
+                <!-- Расписание создаётся через JavaScript -->
+            </div>
+
+        </section>
+
+        <section class="schedule-bottom">
+            <p class="section-label">ТВОЁ ВРЕМЯ — ТВОЯ МУЗЫКА</p>
+            <h2>СОЗДАЙ СОБСТВЕННЫЙ ПЛАН</h2>
+            <p>Добавляй выступления и не пропускай любимых исполнителей.</p>
+            <a href="my-ticket.html" class="main-button">
+                Мой план →
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">NEON<span>FEST</span></a>
+        <p>© 2027 NEON FEST. Все права защищены.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

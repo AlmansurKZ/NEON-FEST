@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINE-UP — NEON FEST</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">NEON<span>FEST</span></a>
+
+        <nav class="navigation">
+            <a href="index.html">Главная</a>
+            <a href="lineup.html">Артисты</a>
+            <a href="schedule.html">Расписание</a>
+            <a href="map.html">Карта</a>
+            <a href="tickets.html">Билеты</a>
+            <a href="my-ticket.html">Мой билет</a>
+        </nav>
+
+        <a href="tickets.html" class="header-button">Купить билет</a>
+    </header>
+
+    <main class="lineup-page">
+
+        <section class="lineup-hero">
+            <p class="section-label">12–13 ИЮНЯ 2027 • АСТАНА</p>
+            <h1>OUR <span>LINE-UP</span></h1>
+            <p>
+                Два дня. Три сцены. Двадцать артистов.
+                Твоя музыка — твои эмоции!
+            </p>
+        </section>
+
+        <section class="artists-section">
+
+            <div class="artists-heading">
+                <div>
+                    <p class="section-label">НАШИ ИСПОЛНИТЕЛИ</p>
+                    <h2>ЗВУК БУДУЩЕГО</h2>
+                </div>
+
+                <div class="plan-counter">
+                    Мой план: <span id="plan-count">0</span>
+                </div>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="EDM">EDM</button>
+                <button class="filter-btn" data-filter="Electronic">Electronic</button>
+                <button class="filter-btn" data-filter="Dubstep">Dubstep</button>
+                <button class="filter-btn" data-filter="Pop">Pop</button>
+            </div>
+
+            <div class="artists-grid" id="artists-grid">
+                <!-- Карточки создаются через JavaScript -->
+            </div>
+
+        </section>
+
+        <section class="lineup-bottom">
+            <p class="section-label">ТВОЙ ФЕСТИВАЛЬ</p>
+            <h2>НЕ ПРОПУСТИ СВОЁ ВЫСТУПЛЕНИЕ</h2>
+            <p>
+                Добавляй любимых артистов в свой план
+                и готовься к незабываемым эмоциям.
+            </p>
+
+            <a href="my-ticket.html" class="main-button">
+                Посмотреть мой план →
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">NEON<span>FEST</span></a>
+        <p>© 2027 NEON FEST. Все права защищены.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

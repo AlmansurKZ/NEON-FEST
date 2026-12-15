@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой билет — NEON FEST</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">NEON<span>FEST</span></a>
+
+    <nav class="navigation">
+        <a href="index.html">Главная</a>
+        <a href="lineup.html">Артисты</a>
+        <a href="schedule.html">Расписание</a>
+        <a href="map.html">Карта</a>
+        <a href="tickets.html">Билеты</a>
+        <a href="my-ticket.html">Мой билет</a>
+    </nav>
+
+    <a href="tickets.html" class="header-button">Купить билет</a>
+</header>
+
+<main class="my-ticket-page">
+
+    <section class="my-ticket-hero">
+        <p class="section-label">NEON FEST • ASTANA 2027</p>
+        <h1>MY <span>TICKET</span></h1>
+        <p>Твой пропуск в мир музыки и эмоций.</p>
+    </section>
+
+    <section class="personal-content">
+
+        <div class="personal-heading">
+            <p class="section-label">ТВОЙ ФЕСТИВАЛЬ</p>
+            <h2>ЭЛЕКТРОННЫЙ БИЛЕТ</h2>
+        </div>
+
+        <div id="ticket-container">
+            <div class="digital-ticket">
+
+                <div class="ticket-top">
+                    <div>
+                        <p class="ticket-brand">NEON<span>FEST</span></p>
+                        <h2 id="ticket-tariff">STANDARD</h2>
+                        <p>12–13 ИЮНЯ 2027 • АСТАНА</p>
+                    </div>
+
+                    <div class="ticket-status">✓ АКТИВЕН</div>
+                </div>
+
+                <div class="ticket-divider"></div>
+
+                <div class="ticket-information">
+                    <div>
+                        <span>ВЛАДЕЛЕЦ</span>
+                        <strong id="ticket-name">—</strong>
+                    </div>
+
+                    <div>
+                        <span>EMAIL</span>
+                        <strong id="ticket-email">—</strong>
+                    </div>
+
+                    <div>
+                        <span>НОМЕР ЗАКАЗА</span>
+                        <strong id="ticket-id">—</strong>
+                    </div>
+
+                    <div>
+                        <span>МЕСТА</span>
+                        <strong id="ticket-seats">—</strong>
+                    </div>
+
+                    <div>
+                        <span>КОЛИЧЕСТВО</span>
+                        <strong id="ticket-quantity">—</strong>
+                    </div>
+
+                    <div>
+                        <span>СТОИМОСТЬ</span>
+                        <strong id="ticket-total">—</strong>
+                    </div>
+                </div>
+
+                <div class="ticket-bottom">
+                    <div>
+                        <p>ТВОЙ ПЕРСОНАЛЬНЫЙ ПРОПУСК</p>
+                        <strong>FEEL THE ENERGY.</strong>
+                    </div>
+
+                    <div id="ticket-qr"></div>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="no-ticket" class="no-ticket" style="display:none;">
+            <h2>БИЛЕТ ПОКА НЕ НАЙДЕН</h2>
+            <p>Сначала приобрети билет на NEON FEST.</p>
+            <a href="tickets.html" class="header-button">Купить билет</a>
+        </div>
+
+        <section class="my-plan-section">
+            <p class="section-label">ТВОИ ИЗБРАННЫЕ ВЫСТУПЛЕНИЯ</p>
+            <h2>МОЙ ПЛАН</h2>
+            <p class="plan-description">
+                Здесь собраны артисты, которых ты выбрал для своего фестиваля.
+            </p>
+
+            <div id="my-plan-list" class="my-plan-list">
+                <p class="empty-plan">Загружаем твой план...</p>
+            </div>
+
+            <a href="lineup.html" class="plan-link">
+                ВЫБРАТЬ АРТИСТОВ →
+            </a>
+        </section>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">NEON<span>FEST</span></a>
+    <p>© 2027 NEON FEST. Все права защищены.</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
