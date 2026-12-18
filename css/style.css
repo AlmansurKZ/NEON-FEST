@@ -1862,26 +1862,84 @@ select:focus-visible {
     background: #a21caf;
 }
 
+
 @media (max-width: 700px) {
+
+    /* Шапка сайта */
     .header {
         position: relative;
+        flex-direction: column;
         justify-content: center;
+        align-items: center;
+        gap: 18px;
+        padding: 20px 15px;
         text-align: center;
     }
 
+    /* Меню */
     .navigation {
-        gap: 14px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+        width: 100%;
     }
 
+    .navigation a {
+        font-size: 13px;
+    }
+
+    /* Кнопка покупки */
     .header-button {
         width: 100%;
+        max-width: 280px;
+        box-sizing: border-box;
         text-align: center;
     }
 
+    /* Главная */
     .hero {
         min-height: 570px;
+        padding: 60px 18px;
+    }
+
+    /* Секции */
+    section {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    /* Карточки */
+    .artist-card,
+    .tariff-card,
+    .schedule-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Электронный билет */
+    .digital-ticket {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 20px;
+    }
+
+    .ticket-information {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .ticket-bottom {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    /* Заголовки */
+    h1 {
+        font-size: clamp(32px, 10vw, 52px);
     }
 }
+
 
 @media (prefers-reduced-motion: reduce) {
     *,
@@ -1890,5 +1948,217 @@ select:focus-visible {
         scroll-behavior: auto !important;
         animation-duration: 0.01ms !important;
         transition-duration: 0.01ms !important;
+    }
+}
+
+/* Плавное появление карточек артистов */
+
+@keyframes artistAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.artist-card {
+    animation: artistAppear 0.6s ease both;
+}
+
+.artist-card:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.artist-card:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.artist-card:nth-child(4) {
+    animation-delay: 0.3s;
+}
+
+.artist-card:nth-child(5) {
+    animation-delay: 0.4s;
+}
+
+.artist-card:nth-child(6) {
+    animation-delay: 0.5s;
+}
+
+.artist-card:nth-child(7) {
+    animation-delay: 0.6s;
+}
+
+.artist-card:nth-child(8) {
+    animation-delay: 0.7s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .artist-card {
+        animation: none;
+    }
+}
+
+/* Интерактивные карточки артистов */
+
+.artist-card {
+    overflow: hidden;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.artist-card:hover {
+    transform: translateY(-8px);
+    border-color: #e879f9;
+    box-shadow: 0 15px 35px #d946ef45;
+}
+
+.artist-card img {
+    transition: transform 0.4s ease;
+}
+
+.artist-card:hover img {
+    transform: scale(1.06);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .artist-card,
+    .artist-card img {
+        transition: none;
+    }
+
+    .artist-card:hover,
+    .artist-card:hover img {
+        transform: none;
+    }
+}
+
+/* Улучшение карточек расписания */
+
+.schedule-card {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #593568;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.schedule-card:hover {
+    transform: translateY(-5px);
+    border-color: #e879f9;
+    box-shadow: 0 12px 30px #d946ef40;
+}
+
+.schedule-card:hover h3 {
+    color: #e879f9;
+    transition: color 0.3s ease;
+}
+
+/* Эффекты тарифов */
+
+.tariff-card {
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.tariff-card:hover {
+    transform: translateY(-7px);
+    border-color: #e879f9;
+    box-shadow: 0 15px 35px #d946ef45;
+}
+
+.tariff-card:focus-within {
+    border-color: #e879f9;
+    box-shadow: 0 0 25px #e879f950;
+}
+
+.purchase-button {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.purchase-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px #d946ef80;
+}
+
+/* Улучшение интерактивной карты */
+
+.map-sidebar {
+    transition: box-shadow 0.3s ease;
+}
+
+.map-sidebar:hover {
+    box-shadow: 0 12px 35px #d946ef35;
+}
+
+.map-sidebar button {
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.map-sidebar button:hover {
+    transform: translateX(5px);
+    color: #e879f9;
+}
+
+.map-sidebar button:focus-visible {
+    outline: 2px solid #e879f9;
+    outline-offset: 3px;
+}
+
+/* Улучшение электронного билета */
+
+.digital-ticket {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.digital-ticket:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 45px #d946ef45;
+}
+
+.ticket-information strong {
+    transition: color 0.25s ease;
+}
+
+.ticket-information strong:hover {
+    color: #e879f9;
+}
+
+#ticket-qr {
+    animation: qrAppear 0.8s ease both;
+}
+
+@keyframes qrAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .digital-ticket,
+    #ticket-qr {
+        animation: none;
+        transition: none;
     }
 }
