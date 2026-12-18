@@ -1752,3 +1752,143 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* ===== NEON FEST DESIGN UPGRADE ===== */
+
+:root {
+    --neon-pink: #e879f9;
+    --neon-purple: #a855f7;
+    --surface: #151020;
+    --border-neon: #593568;
+}
+
+body {
+    background:
+        radial-gradient(ellipse at 50% 0%, #24102f 0%, transparent 45%),
+        #080710;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(18px);
+    background: rgba(13, 11, 24, 0.92);
+    box-shadow: 0 8px 30px #00000040;
+}
+
+.logo {
+    transition: 0.3s;
+}
+
+.logo:hover {
+    color: var(--neon-pink);
+    text-shadow: 0 0 18px #e879f9;
+}
+
+.navigation a {
+    position: relative;
+    padding: 8px 0;
+    transition: 0.25s;
+}
+
+.navigation a:hover {
+    color: white;
+    text-shadow: 0 0 12px var(--neon-pink);
+}
+
+.header-button,
+.main-button,
+.purchase-button {
+    box-shadow: 0 0 18px #d946ef35;
+}
+
+.header-button:hover,
+.main-button:hover,
+.purchase-button:hover {
+    box-shadow: 0 0 28px #d946ef90;
+    transform: translateY(-3px);
+}
+
+.artist-card,
+.tariff-card,
+.schedule-card,
+.map-sidebar,
+.digital-ticket,
+.booking-panel,
+.buyer-panel,
+.my-plan-section {
+    backdrop-filter: blur(12px);
+    box-shadow: 0 12px 35px #00000030;
+}
+
+.artist-card,
+.tariff-card,
+.schedule-card {
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.artist-card:hover,
+.tariff-card:hover {
+    box-shadow: 0 15px 40px #d946ef25;
+}
+
+.time-box {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.time-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 28px #d946ef45;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 2px solid #e879f9;
+    outline-offset: 4px;
+}
+
+::selection {
+    color: white;
+    background: #a21caf;
+}
+
+@media (max-width: 700px) {
+    .header {
+        position: relative;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .navigation {
+        gap: 14px;
+    }
+
+    .header-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 570px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
